@@ -35,7 +35,7 @@ A userscript that makes Chinese body text easier to read on any website.
 
 1. 安装用户脚本管理器，例如 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)。
 2. 任选一种方式安装脚本：
-   - 点击 [Greasy Fork 发布页](https://greasyfork.org/) 的安装按钮（发布后替换为实际链接）。
+   - 点击 [Greasy Fork 发布页](https://greasyfork.org/en/scripts/612606-chinese-layout-tweaks) 的安装按钮。
    - 打开仓库中的 [`chinese-layout-tweaks.user.js`](chinese-layout-tweaks.user.js)，点击 **Raw**，脚本管理器会弹出安装页。
    - 在脚本管理器中新建脚本，把仓库中的 [`chinese-layout-tweaks.user.js`](chinese-layout-tweaks.user.js) 文件内容复制进去并保存。
 3. 打开任意中文网页，点击浏览器工具栏里的脚本管理器图标。
@@ -104,7 +104,7 @@ Plenty of reader-mode extensions can improve Chinese typography, but they tend t
 
 1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
 2. Install the script in one of these ways:
-   - Click Install on the [Greasy Fork page](https://greasyfork.org/) (replace with the real link after publishing).
+   - Click Install on the [Greasy Fork page](https://greasyfork.org/en/scripts/612606-chinese-layout-tweaks).
    - Open [`chinese-layout-tweaks.user.js`](chinese-layout-tweaks.user.js) in this repo and click **Raw**. The userscript manager will offer to install it.
    - Create a new script in your userscript manager, paste the contents of [`chinese-layout-tweaks.user.js`](chinese-layout-tweaks.user.js) in this repo and save.
 3. Open any Chinese web page and click your userscript manager's icon in the browser toolbar.

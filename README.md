@@ -1,4 +1,4 @@
-# Chinese layout tweaks｜中文排版调整
+# 中文排版调整 | Chinese layout tweaks
 
 **[中文](#中文) ｜ [English](#english)**
 

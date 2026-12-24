@@ -17,6 +17,8 @@
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
 // @run-at       document-idle
+// @downloadURL https://update.greasyfork.org/scripts/612606/Chinese%20layout%20tweaks.user.js
+// @updateURL https://update.greasyfork.org/scripts/612606/Chinese%20layout%20tweaks.meta.js
 // ==/UserScript==
 
 (function () {
@@ -237,7 +239,7 @@
 
     if (settings.justify === 'justify') {
       decl.push('text-align: justify !important');
-      decl.push('text-justify: inter-character');
+      decl.push('text-justify: auto');
       decl.push('overflow-wrap: break-word');
     } else if (settings.justify === 'left') {
       decl.push('text-align: left !important');

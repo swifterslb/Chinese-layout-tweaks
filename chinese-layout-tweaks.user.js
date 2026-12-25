@@ -3,7 +3,7 @@
 // @name:zh-CN   中文排版调整
 // @name:zh-TW   中文排版調整
 // @namespace    https://github.com/swifterslb/chinese-layout-tweaks
-// @version      1.1
+// @version      1.11
 // @description  Justify, indent, space paragraphs and convert quotes in Chinese body text on any site
 // @description:zh-CN  在任意网站上对中文正文进行对齐、缩进、段间距调整和引号转换
 // @description:zh-TW  在任意網站上對中文正文進行對齊、縮排、段落間距調整和引號轉換
@@ -183,7 +183,7 @@
     if (!text || text.length > 5000) return false;
     const han = hanCount(text);
     if (strict) {
-      const min = el.tagName === 'P' ? 15 : 40;
+      const min = el.tagName === 'P' || el.tagName === 'BLOCKQUOTE' ? 15 : 40;
       if (han < min || han / text.length < 0.5) return false;
     } else if (han < 1) {
       return false;
@@ -192,7 +192,7 @@
   }
 
   function scan() {
-    const candidates = document.body.querySelectorAll('p, div, section');
+    const candidates = document.body.querySelectorAll('p, div, section, blockquote');
     const parents = new Set();
 
     for (const el of candidates) {

@@ -3,7 +3,7 @@
 // @name:zh-CN   中文排版调整
 // @name:zh-TW   中文排版調整
 // @namespace    https://github.com/swifterslb/chinese-layout-tweaks
-// @version      1.11
+// @version      1.12
 // @description  Justify, indent, space paragraphs and convert quotes in Chinese body text on any site
 // @description:zh-CN  在任意网站上对中文正文进行对齐、缩进、段间距调整和引号转换
 // @description:zh-TW  在任意網站上對中文正文進行對齊、縮排、段落間距調整和引號轉換
@@ -170,6 +170,7 @@
   }
 
   function isLeafBlock(el) {
+    if (el.classList.contains('x-article-body')) return true;
     return el.tagName === 'P' || !el.querySelector(BLOCK_CHILD);
   }
 
@@ -192,7 +193,7 @@
   }
 
   function scan() {
-    const candidates = document.body.querySelectorAll('p, div, section, blockquote');
+    const candidates = document.body.querySelectorAll('p, div, section, blockquote, .x-article-body');
     const parents = new Set();
 
     for (const el of candidates) {
